@@ -5,7 +5,11 @@
 <a id="english"></a>
 ## English
 
-Warsaw-based developer. running [skanfirmy.pl](https://skanfirmy.pl). Day job in process automation at a global ad-tech company.
+Warsaw-based developer running [skanfirmy.pl](https://skanfirmy.pl). Day job in process automation at a global ad-tech company. Founder and President of the Board of the KCWOP Foundation.
+
+### Foundation
+
+- **[KCWOP Foundation](https://kcwop.pl)** (Fundacja Krajowe Centrum Wsparcia Organizacji Pozarządowych, KRS 0001281540): helps Polish foundations and associations with technology and communication: email and accounts, websites, online visibility and free tools from nonprofit programmes. Contact: kontakt@kcwop.pl
 
 ### Products
 
@@ -82,7 +86,11 @@ Available for consulting on Polish tax and business integrations (KSeF, GUS/NFZ/
 <a id="polski"></a>
 ## Polski
 
-Deweloper z Warszawy. Prowadzę JDG, w ramach której działa [skanfirmy.pl](https://skanfirmy.pl). Na co dzień zajmuję się automatyzacją procesów w globalnej firmie z branży ad-tech.
+Deweloper z Warszawy, prowadzę [skanfirmy.pl](https://skanfirmy.pl). Na co dzień zajmuję się automatyzacją procesów w globalnej firmie z branży ad-tech. Jestem fundatorem i prezesem zarządu Fundacji KCWOP.
+
+### Fundacja
+
+- **[KCWOP](https://kcwop.pl)** (Fundacja Krajowe Centrum Wsparcia Organizacji Pozarządowych, KRS 0001281540): wspiera fundacje i stowarzyszenia w technologii i komunikacji: poczta i konta, strony, widoczność w sieci i narzędzia z programów dla NGO. Kontakt: kontakt@kcwop.pl
 
 ### Produkty
 

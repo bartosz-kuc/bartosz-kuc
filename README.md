@@ -5,7 +5,7 @@
 <a id="english"></a>
 ## English
 
-Warsaw-based developer. JDG owner running [skanfirmy.pl](https://skanfirmy.pl). Day job in process automation at a global ad-tech company.
+Warsaw-based developer. running [skanfirmy.pl](https://skanfirmy.pl). Day job in process automation at a global ad-tech company.
 
 ### Products
 

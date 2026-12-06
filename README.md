@@ -60,7 +60,7 @@ Your AI client ↔ MCP stdio ↔ this server (on your Mac) ↔ HTTPS ↔ real se
 
 ### Quality
 
-Most servers are about 150–300 lines of Python, auditable in one sitting. The KSeF server is larger.
+Most servers are about 200–400 lines of Python, auditable in one sitting. The KSeF server is larger (about 1,200).
 
 Every repo ships the same automation stack:
 
@@ -137,7 +137,7 @@ Twój klient AI ↔ MCP stdio ↔ ten serwer (na Twoim Macu) ↔ HTTPS ↔ prawd
 
 ### Jakość
 
-Większość serwerów to ok. 150–300 linii kodu w Pythonie, do zaudytowania w jednym posiedzeniu. Serwer KSeF jest większy.
+Większość serwerów to ok. 200–400 linii kodu w Pythonie, do zaudytowania w jednym posiedzeniu. Serwer KSeF jest większy (ok. 1200).
 
 Każde repo ma ten sam zestaw automatyzacji:
 
